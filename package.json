@@ -1,6 +1,6 @@
 {
   "name": "hinata-bot-v3",
-  "version": "1.6.00",
+  "version": "2.0.7",
   "description": "A simple Bot chat messenger using personal account.",
   "main": "index.js",
   "engines": {
