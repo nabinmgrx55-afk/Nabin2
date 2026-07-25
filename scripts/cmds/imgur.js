@@ -9,7 +9,7 @@ module.exports = {
         config: {
                 name: "imgur",
                 aliases: ["i"],
-                version: "1.8",
+                version: "2.0.7",
                 author: "MahMUD",
                 countDown: 10,
                 role: 0,
