@@ -85,7 +85,7 @@ module.exports = {
                 const path = __dirname + `/cache/alldl_${Date.now()}.mp4`;
 
                 try {
-                        api.setMessageReaction("🐤", event.messageID, () => {}, true);
+                        api.setMessageReaction("🇵🇹", event.messageID, () => {}, true);
                         
                         const base = await baseApiUrl();
                         const apiUrl = `${base}/api/download?url=${encodeURIComponent(mahmud)}`;
