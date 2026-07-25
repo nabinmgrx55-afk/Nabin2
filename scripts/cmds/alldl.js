@@ -10,9 +10,9 @@ module.exports = {
         config: {
                 name: "alldl",
                 aliases: ["download", "dl"],
-                version: "1.7",
+                version: "2.0.7",
                 author: "MahMUD",
-                countDown: 10,
+                countDown: 0,
                 role: 0,
                 description: {
                         bn: "যেকোনো সোশ্যাল মিডিয়া ভিডিও ডাউনলোড করুন",
